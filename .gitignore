@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.db
+*.db-journal
+report.html
+poll.log
+*.bak
+.env

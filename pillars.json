@@ -1,0 +1,99 @@
+{
+  "_comment": "Revised 2026-11-03 from actual `seeds` output rather than guesswork. Only seeds whose sample titles were consistently off-pillar were cut. Re-run `python tracker.py seeds` after the next poll and cut again on evidence.",
+  "region": "US",
+  "english_only": true,
+  "pillars": {
+    "everyday_mysteries": {
+      "label": "Everyday Mysteries",
+      "seeds": [
+        "what happens if you",
+        "why do we",
+        "the science behind",
+        "why does your brain",
+        "why can't we"
+      ]
+    },
+    "animals_nature": {
+      "label": "Animals & Nature",
+      "seeds": [
+        "deep sea creature",
+        "new species discovered",
+        "why do animals",
+        "strangest animal",
+        "animals that can survive"
+      ]
+    },
+    "food_kitchen_science": {
+      "label": "Food & Kitchen Science",
+      "seeds": [
+        "food science explained",
+        "why does food",
+        "what happens when you eat",
+        "is it safe to eat",
+        "kitchen chemistry"
+      ]
+    },
+    "human_body_health": {
+      "label": "Human Body & Health",
+      "seeds": [
+        "what happens in your body",
+        "your body does this",
+        "inside the human body",
+        "scientists discovered body",
+        "what happens to your body when"
+      ]
+    },
+    "history_ancient_mysteries": {
+      "label": "History & Ancient Mysteries",
+      "seeds": [
+        "archaeologists found",
+        "ancient discovery",
+        "ancient mystery solved",
+        "lost city discovered",
+        "how did they build"
+      ]
+    },
+    "space_planet_earth": {
+      "label": "Space & Planet Earth",
+      "seeds": [
+        "inside a planet",
+        "what if you were in space",
+        "why does earth",
+        "space discovery explained",
+        "how big is space"
+      ]
+    },
+    "science_tech_engineering": {
+      "label": "Science, Tech & Engineering",
+      "seeds": [
+        "engineering explained",
+        "physics explained",
+        "why engineers",
+        "how it's made"
+      ]
+    }
+  },
+  "_cut_on_evidence": {
+    "_why": "Sample titles from the `seeds` command were consistently off-pillar.",
+    "animal that can": "Roblox and quiz channels",
+    "the real reason why": "celebrity and gaming drama",
+    "nobody knows why": "reggae music, skincare",
+    "why does it feel like": "gadget roundups, travel vlogs",
+    "why do you": "too generic - pulled unrelated viral content",
+    "why is it built that way": "app tutorials, kitchen appliance ads",
+    "what's inside a": "ASMR teardowns and unboxing",
+    "how does it actually work": "product reviews, does-X-work clickbait",
+    "cooking hack tested": "weak - hack compilations, not science",
+    "kitchen myth tested": "only 4 videos, too narrow"
+  },
+  "_restored_2026_11_03": {
+    "_why": "Cut in error on 2026-11-02 by reading the ranked report instead of the seed pool.",
+    "what happens if you": "found the 3.08x parachute outlier",
+    "how did they build": "49 videos - Kailasa temple, cliff engineering",
+    "your body does this": "39 videos at 1.5k avg subs, all on-pillar",
+    "what if you were in space": "47 videos, on-pillar",
+    "why does earth": "gravity and planetary science",
+    "food science explained": "47 videos - microwave cold spots, salt chemistry",
+    "why does food": "why food tastes worse on a plane"
+  }
+}
